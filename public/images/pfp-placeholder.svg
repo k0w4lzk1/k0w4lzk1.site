@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Profile placeholder">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#f2e6c9"/>
+      <stop offset="100%" stop-color="#d6c59a"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="url(#bg)"/>
+  <g fill="#3a2f25" opacity="0.85">
+    <circle cx="80" cy="68" r="24"/>
+    <path d="M32 150 C 36 110, 60 98, 80 98 C 100 98, 124 110, 128 150 Z"/>
+  </g>
+  <text x="80" y="153" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace"
+        font-size="8" fill="#3a2f25" opacity="0.55" letter-spacing="1.5">pfp</text>
+</svg>
