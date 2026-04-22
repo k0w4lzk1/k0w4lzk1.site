@@ -50,7 +50,7 @@ export default function AboutPage() {
 
         <main className="max-w-2xl mx-auto px-5 sm:px-6 pt-2 pb-24">
           <p className="text-[11px] uppercase tracking-[0.3em] text-accent mb-10 text-center">
-            about
+	 (yes the pic is me,trust)
           </p>
 
           <div className="flex flex-col items-center text-center">
